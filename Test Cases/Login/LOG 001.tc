@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>POSITIVE</description>
+   <name>LOG 001</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>61ba2cd6-6a50-49dd-a953-62c5030a7256</testCaseGuid>
+</TestCaseEntity>
