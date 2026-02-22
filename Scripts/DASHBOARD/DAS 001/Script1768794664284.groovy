@@ -30,5 +30,3 @@ WebUI.click(findTestObject('Object Repository/Page_Satu Template  Telkom Univers
 
 WebUI.verifyElementVisible(findTestObject('Page_Satu Template  Telkom University/h6_Beranda'))
 
-WebUI.closeBrowser()
-
